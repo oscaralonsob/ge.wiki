@@ -1,1 +1,3 @@
-Welcome to the ge wiki!
+# List of things to do/improve:
+
+- [ ] Encapsulate std::pointers
