@@ -4,7 +4,7 @@
 - [x] Registry in tpp, removing the template definition in registry.cpp
 - [ ] Pool and component in tpp
 - [ ] Systems in cpp files
-- [ ] Tilemaps
+- [X] Tilemaps
 - [ ] Colision system
 - [ ] Animation system
 - [ ] Event system
