@@ -8,3 +8,5 @@
 - [ ] Colision system
 - [ ] Animation system
 - [ ] Event system
+- [ ] Tilemaps in system
+- [ ] Add layers to the z index implementation
