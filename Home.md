@@ -6,7 +6,7 @@
 - [ ] Systems in cpp files
 - [X] Tilemaps
 - [ ] Colision system
-- [ ] Animation system
+- [X] Animation system
 - [ ] Event system
 - [ ] Tilemaps in system
 - [ ] Add layers to the z index implementation
