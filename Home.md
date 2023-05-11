@@ -5,8 +5,9 @@
 - [ ] Pool and component in tpp
 - [ ] Systems in cpp files
 - [X] Tilemaps
-- [ ] Colision system
+- [X] Colision system
 - [X] Animation system
 - [ ] Event system
 - [ ] Tilemaps in system
 - [ ] Add layers to the z index implementation
+- [ ] Logger with events to avoid references to registry/static class
