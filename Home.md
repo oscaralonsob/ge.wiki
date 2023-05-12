@@ -11,3 +11,4 @@
 - [ ] Tilemaps in system
 - [ ] Add layers to the z index implementation
 - [ ] Logger with events to avoid references to registry/static class
+- [ ] Remove TArgs, pass the component itself maybe?
