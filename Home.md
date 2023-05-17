@@ -12,6 +12,7 @@
 - [ ] Input System
 - [ ] Camera System
 - [ ] Debug system
+- [X] Killing entities
 - [ ] Adding projectiles
 - [ ] Add layers to the z index implementation
 - [ ] Logger with events to avoid references to registry/static class
