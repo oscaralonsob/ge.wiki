@@ -14,6 +14,7 @@
 - [ ] Add layers to the z index implementation
 - [ ] Logger with events to avoid references to registry/static class
 - [ ] Remove TArgs, pass the component itself maybe?
+- [ ] Refactoring event bus, again templates
 - [ ] Debug system
   - [ ] Collision?
   - [ ] Logs?
