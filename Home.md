@@ -18,6 +18,8 @@
 - [ ] Debug system
   - [ ] Collision?
   - [ ] Logs?
+- [ ] Registry in protected (systems)
+- [ ] Logger in protected (systems)
 
 ## Done
 
