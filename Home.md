@@ -5,7 +5,6 @@
 - [ ] Encapsulate std::pointers ([StackOverflow](https://stackoverflow.com/questions/70779104/how-to-create-a-wrapper-for-stdmake-uniquet))
 - [ ] Pool and component in tpp
 - [ ] Systems in cpp files
-- [ ] Event system
 - [ ] Tilemaps in system
 - [ ] Input System
 - [ ] Camera System
@@ -28,5 +27,6 @@
 - [X] ~~Animation system~~
 - [X] ~~Killing entities~~
 - [x] ~~Registry in tpp, removing the template definition in registry.cpp~~
+- [X] ~~Event system~~
 
 ## Cancelled
