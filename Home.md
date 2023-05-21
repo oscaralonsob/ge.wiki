@@ -6,7 +6,6 @@
 - [ ] Pool and component in tpp
 - [ ] Systems in cpp files
 - [ ] Tilemaps in system
-- [ ] Input System
 - [ ] Camera System
 - [ ] Debug system
 - [ ] Adding projectiles
@@ -28,5 +27,6 @@
 - [X] ~~Killing entities~~
 - [x] ~~Registry in tpp, removing the template definition in registry.cpp~~
 - [X] ~~Event system~~
+- [X] ~~Input System~~
 
 ## Cancelled
