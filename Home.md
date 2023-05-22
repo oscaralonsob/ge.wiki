@@ -18,6 +18,7 @@
   - [ ] Logs?
 - [ ] Registry in protected (systems)
 - [ ] Logger in protected (systems)
+- [ ] Investigate and add cppcheck in pre-commit
 
 ## Done
 
