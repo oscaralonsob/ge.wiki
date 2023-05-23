@@ -6,7 +6,6 @@
 - [ ] Pool and component in tpp
 - [ ] Systems in cpp files
 - [ ] Tilemaps in system
-- [ ] Camera System
 - [ ] Debug system
 - [ ] Adding projectiles
 - [ ] Add layers to the z index implementation
@@ -19,6 +18,7 @@
 - [ ] Registry in protected (systems)
 - [ ] Logger in protected (systems)
 - [ ] Investigate and add cppcheck in pre-commit
+- [ ] Camera and Game info as static
 
 ## Done
 
@@ -29,5 +29,6 @@
 - [x] ~~Registry in tpp, removing the template definition in registry.cpp~~
 - [X] ~~Event system~~
 - [X] ~~Input System~~
+- [X] ~~Camera System~~
 
 ## Cancelled
